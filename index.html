@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/images/fav-icon-dinner.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="./css/all.min.css.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!----- Start Header ----->
+    <header>
+      <nav class="navbar navbar-expand-lg my-nav">
+        <div class="container">
+          <div class="navbar-brand d-flex align-items-center gap-3">
+            <i class="fas fa-utensils"></i>
+            <div class="logo">
+              <h1>What's For Dinner</h1>
+              <p>Your daily meal inspiration</p>
+            </div>
+          </div>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-2"
+            >
+              <li class="nav-item">
+                <a class="nav-link" href="#">
+                  <i class="fas fa-bookmark fs-5"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">
+                  <i class="fas fa-history fs-5"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">
+                  <i class="fas fa-cog fs-5"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">
+                  <img
+                    class="rounded-circle nav-icon"
+                    src="./assets/images/imgi_1_avatar-4.jpg"
+                    alt=""
+                  />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!----- End Header ----->
+
+    <main>
+      <!-- ===== Start Recipe Card ===== -->
+      <div id="recipesContainer"></div>
+      <!-- ===== End Recipe Card ===== -->
+    </main>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
